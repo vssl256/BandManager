@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="339.0" prefWidth="454.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.SetlistController">
+   <children>
+      <Text layoutX="21.0" layoutY="13.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Setlists" />
+      <TableView fx:id="table" layoutX="22.0" layoutY="22.0" prefHeight="237.0" prefWidth="273.0" style="-fx-background-color: darkgray;" AnchorPane.bottomAnchor="81.0" AnchorPane.leftAnchor="21.0" AnchorPane.topAnchor="21.0">
+         <columns>
+            <TableColumn fx:id="concertColumn" prefWidth="59.0" text="Concert" />
+            <TableColumn fx:id="trackColumn" minWidth="2.0" prefWidth="50.0" text="Track" />
+            <TableColumn fx:id="orderColumn" minWidth="0.0" prefWidth="60.0" text="Order" />
+         </columns>
+      </TableView>
+      <VBox alignment="CENTER_RIGHT" layoutX="338.0" layoutY="22.0" prefHeight="297.0" prefWidth="130.0" spacing="50.0" AnchorPane.bottomAnchor="21.0" AnchorPane.rightAnchor="21.0" AnchorPane.topAnchor="21.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#onAddClick" text="➕ Добавить" />
+            <Button mnemonicParsing="false" onAction="#onEditClick" text="✒  Редактировать" />
+            <Button mnemonicParsing="false" onAction="#onDeleteClick" text="🗑  Удалить" />
+         </children>
+      </VBox>
+      <HBox alignment="BOTTOM_CENTER" layoutX="27.0" layoutY="276.0" prefHeight="17.0" prefWidth="402.0" spacing="5.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0">
+         <children>
+            <TextField fx:id="concertIdField" />
+            <TextField fx:id="trackIdField" />
+            <TextField fx:id="orderField" />
+         </children>
+      </HBox>
+      <Text layoutX="164.0" layoutY="289.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID Трека" />
+      <Text layoutX="302.0" layoutY="289.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Номер" />
+      <Text layoutX="21.0" layoutY="289.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID Концерта" />
+   </children>
+</AnchorPane>

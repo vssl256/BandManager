@@ -14,6 +14,8 @@
             <Button mnemonicParsing="false" onAction="#showTracks" text="Треки" />
             <Button mnemonicParsing="false" onAction="#showConcerts" text="Концерты" />
             <Button mnemonicParsing="false" onAction="#showMerch" text="Мерч" />
+            <Button mnemonicParsing="false" onAction="#showMerchSales" prefHeight="25.0" prefWidth="72.0" text="Продажи" />
+            <Button mnemonicParsing="false" onAction="#showSetlists" text="Сет-листы" />
          </children>
          <padding>
             <Insets left="20.0" />

@@ -33,11 +33,4 @@ public class Track {
 
     public String getAlbum() { return album; }
     public void setAlbum(String album) { this.album = album; }
-
-    public String getTabs() { return tabs; }
-    public void setTabs(String tabs) { this.tabs = tabs; }
-
-    public String getLyrics() { return lyrics; }
-    public void setLyrics(String lyrics) { this.lyrics = lyrics; }
-
 }

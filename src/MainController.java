@@ -25,6 +25,9 @@ public class MainController {
     }
 
     @FXML
+    private void showMerchSales() { loadView( "view/MerchSales.fxml" ); }
+
+    @FXML
     private void showSetlists() {
         loadView("view/Setlists.fxml");
     }

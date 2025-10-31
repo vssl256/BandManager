@@ -6,7 +6,7 @@
 <?import java.lang.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="339.0" prefWidth="454.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="MerchandiseDAO">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="339.0" prefWidth="454.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.MerchandiseController">
    <children>
       <Text layoutX="21.0" layoutY="13.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Merchandise" />
       <TableView fx:id="table" layoutX="22.0" layoutY="22.0" prefHeight="237.0" prefWidth="273.0" style="-fx-background-color: darkgray;" AnchorPane.bottomAnchor="81.0" AnchorPane.leftAnchor="21.0" AnchorPane.topAnchor="21.0">

@@ -1,3 +1,5 @@
+package controllers;
+
 import javafx.fxml.FXML;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
@@ -5,7 +7,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
 import models.Merchandise;
 
-public class MerchandiseDAO {
+public class MerchandiseController {
     @FXML private TableView<Merchandise> table;
     @FXML private TableColumn<Merchandise, String> nameColumn;
     @FXML private TableColumn<Merchandise, String> typeColumn;

@@ -23,6 +23,4 @@ public class Concert {
     public String getVenue() { return venue; }
     public int getRoyalty() { return royalty; }
     public int getExpenses() { return expenses; }
-
-    public int getProfit() { return royalty - expenses; }
 }

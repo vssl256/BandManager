@@ -1,3 +1,5 @@
+package controllers;
+
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.DatePicker;
@@ -7,7 +9,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
 import models.Concert;
 
-public class ConcertDAO {
+public class ConcertController {
     @FXML private TableView<Concert> table;
     @FXML private TableColumn<Concert, String> dateColumn;
     @FXML private TableColumn<Concert, String> cityColumn;

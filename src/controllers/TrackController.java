@@ -1,3 +1,5 @@
+package controllers;
+
 import javafx.fxml.FXML;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
@@ -5,7 +7,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
 import models.Track;
 
-public class TrackDAO {
+public class TrackController {
 
     @FXML private TableView<Track> table;
     @FXML private TableColumn<Track, Integer> idColumn;
